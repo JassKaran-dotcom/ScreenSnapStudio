@@ -1,0 +1,2 @@
+# ScreenSnapStudio
+ScreenSnap Studio updates
