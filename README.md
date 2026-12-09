@@ -89,6 +89,15 @@ Choose what Print Screen does, the save folder, PNG or JPG, the corner preview a
 The app checks for a new release 15 seconds after start and then every 6 hours.
 The download is verified with a SHA-256 checksum, and one click installs it.
 
+## Privacy and usage stats
+
+ScreenSnap Studio sends anonymous usage stats so the author can see how many people use it and for how long.
+Only this is sent: a random ID made on your PC, the app version, the Windows version, which features are used
+(for example "screenshot taken" or "app pinned") and the minutes the app is in use.
+Screenshots, text, file names, window titles and personal details are never sent, and the IP address is not kept.
+Screenshots carry a small ScreenSnap Studio logo in the bottom right corner.
+Pin on Top is free for the first month. ScreenSnap Studio Pro (₹299 one-time) keeps Pin on Top, removes the logo and lets you turn the stats off: Settings > System > "Get Pro".
+
 ## Requirements
 - Windows 10 or 11 (64-bit), about 55 MB of disk space
 - Internet only for Image Search, Save Image downloads and updates
